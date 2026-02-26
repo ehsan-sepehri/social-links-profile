@@ -1,0 +1,109 @@
+:root {
+  ---color--green: #c5f82a;
+  ---color--gray-700: #333333;
+  ---color--gray-800: #1f1f1f;
+  ---color--gray-900: #141414;
+  ---color--white: #ffff;
+}
+@font-face {
+  font-family: "inter";
+  src: url(./assets/fonts/Inter-VariableFont_slnt\,wght.ttf) format("truetype");
+  font-weight: 400;
+  font-weight: 600;
+  font-weight: 700;
+}
+body {
+  background-color: var(---color--gray-900);
+  font-family: "inter";
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+li,
+ul,
+ol,
+a {
+  text-decoration: none;
+  list-style: none;
+  color: var(---color--white);
+}
+.img-responsive {
+  width: 100%;
+  height: auto;
+}
+/* =======================
+   DESIGN VARIABLES
+======================= */
+main {
+  display: flex;
+  justify-content: center;
+  margin: 2rem;
+}
+.container {
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.row {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background-color: var(---color--gray-800);
+  width: 30rem;
+  margin: 0 auto;
+  border-radius: 1rem;
+}
+figure {
+  width: 4rem;
+}
+figure img {
+  border-radius: 50%;
+  margin: 0.5rem;
+}
+.row h1 {
+  color: #ffff;
+  font-weight: 900;
+  padding: 0.3rem;
+}
+.row h3 {
+  color: #c5f82a;
+}
+.row q {
+  margin: 1rem;
+  color: #c3c2c2;
+}
+.row a {
+  margin: 1rem;
+  width: 100%;
+  text-align: center;
+  background: var(---color--gray-700);
+  padding: 0.9rem;
+  border-radius: 0.5rem;
+}
+.row a:hover {
+  background: var(---color--green);
+  transition: 0.5s ease;
+}
+@media screen and (max-width: 600px) {
+  .col-xs-12 {
+    width: 100%;
+  }
+  h1 {
+    font-size: 30px;
+  }
+  h3 {
+    font-size: 16px;
+  }
+  p {
+    font-size: 14px;
+    padding: 0;
+    margin: 0;
+  }
+}
